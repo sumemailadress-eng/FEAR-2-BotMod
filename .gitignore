@@ -1,0 +1,11 @@
+# build output (see Releases)
+/bin/
+/obj/
+/BotModLauncher.exe
+# local only
+/logs/
+/testprofile/
+# one-off local scripts
+/tools/*
+!/tools/goretest.cpp
+!/tools/spreadtest.cpp
